@@ -1,0 +1,122 @@
+id_destinasi,nama_tempat,kategori,provinsi,jam_buka,jam_tutup,durasi_kunjungan_menit,latitude,longitude
+D01,Gunung Bromo,Alam,Jawa Timur,00:00,23:59,180,-7.942493,112.953012
+D02,Kawah Ijen,Alam,Jawa Timur,01:00,12:00,240,-8.058333,114.241667
+D03,Jatim Park 1,Wahana,Jawa Timur,08:30,16:30,240,-7.883500,112.529000
+D04,Jatim Park 2,Wahana,Jawa Timur,09:30,17:30,240,-7.888500,112.529400
+D05,Jatim Park 3,Wahana,Jawa Timur,11:00,20:00,180,-7.896200,112.553900
+D06,Museum Angkut,Edukasi,Jawa Timur,12:00,20:00,180,-7.879700,112.520400
+D07,Pantai Balekambang,Alam,Jawa Timur,00:00,23:59,120,-8.394100,112.537500
+D08,Pantai Tiga Warna,Alam,Jawa Timur,07:00,14:00,120,-8.435700,112.678700
+D09,Pantai Goa Cina,Alam,Jawa Timur,06:00,18:00,90,-8.441900,112.651700
+D10,Taman Nasional Baluran,Alam,Jawa Timur,07:30,16:00,180,-7.842700,114.382000
+D11,Alun-Alun Batu,Budaya,Jawa Timur,00:00,23:59,60,-7.871500,112.527300
+D12,Taman Selecta,Wahana,Jawa Timur,06:00,17:00,120,-7.822900,112.528300
+D13,Coban Rondo,Alam,Jawa Timur,08:00,16:00,90,-7.884500,112.477200
+D14,Coban Rais,Alam,Jawa Timur,07:00,15:00,90,-7.899700,112.484200
+D15,Pantai Klayar,Alam,Jawa Timur,00:00,23:59,120,-8.225500,110.947200
+D16,Telaga Sarangan,Alam,Jawa Timur,00:00,23:59,120,-7.671300,111.222700
+D17,Makam Bung Karno,Budaya,Jawa Timur,07:00,17:00,60,-8.085000,112.176400
+D18,Candi Penataran,Budaya,Jawa Timur,08:00,16:00,90,-8.015200,112.209100
+D19,Gili Ketapang,Alam,Jawa Timur,06:00,17:00,180,-7.682300,113.250500
+D20,Pantai Papuma,Alam,Jawa Timur,00:00,23:59,120,-8.423000,113.559300
+D21,Monumen Kapal Selam,Edukasi,Jawa Timur,08:00,21:00,60,-7.265200,112.749500
+D22,Tugu Pahlawan,Budaya,Jawa Timur,07:00,15:00,60,-7.245800,112.737800
+D23,House of Sampoerna,Edukasi,Jawa Timur,09:00,18:00,90,-7.230700,112.734400
+D24,Kenjeran Park,Wahana,Jawa Timur,08:00,17:00,120,-7.247600,112.795200
+D25,Kebun Binatang Surabaya,Edukasi,Jawa Timur,08:00,16:00,180,-7.295100,112.735500
+D26,Taman Safari Prigen,Wahana,Jawa Timur,08:30,16:00,240,-7.761000,112.668500
+D27,Kebun Teh Wonosari,Alam,Jawa Timur,07:00,17:00,120,-7.824200,112.641600
+D28,Candi Singosari,Budaya,Jawa Timur,08:00,16:00,60,-7.896300,112.663100
+D29,Kampung Warna Warni Jodipan,Budaya,Jawa Timur,07:00,17:00,60,-7.983900,112.637200
+D30,Alun-Alun Malang,Budaya,Jawa Timur,00:00,23:59,60,-7.982600,112.630800
+D31,Bakso President,Kuliner,Jawa Timur,08:00,21:30,45,-7.965700,112.637800
+D32,Rawon Setan,Kuliner,Jawa Timur,08:00,23:00,45,-7.261200,112.742300
+D33,Sate Lisidu,Kuliner,Jawa Timur,10:00,22:00,45,-7.287200,112.741000
+D34,Pecel Pincuk Gumilang,Kuliner,Jawa Timur,06:00,12:00,45,-7.300500,112.730200
+D35,Toko Oen Malang,Kuliner,Jawa Timur,08:00,21:30,60,-7.981800,112.631200
+D36,Air Terjun Madakaripura,Alam,Jawa Timur,07:00,16:00,120,-7.846500,113.007600
+D37,Pantai Plengkung (G-Land),Alam,Jawa Timur,00:00,23:59,180,-8.729100,114.316800
+D38,Pulau Merah,Alam,Jawa Timur,07:00,17:00,120,-8.602200,114.026300
+D39,Pantai Teluk Ijo,Alam,Jawa Timur,07:00,16:30,120,-8.552800,113.928800
+D40,De Djawatan Forest,Alam,Jawa Timur,07:00,17:00,90,-8.384600,114.223500
+D41,Kawah Wurung,Alam,Jawa Timur,08:00,16:00,90,-8.058300,114.211700
+D42,Api Abadi Kayangan Api,Alam,Jawa Timur,00:00,23:59,60,-7.228100,111.831500
+D43,Air Terjun Sedudo,Alam,Jawa Timur,07:00,16:00,90,-7.765600,111.751100
+D44,Candi Jago,Budaya,Jawa Timur,08:00,16:00,60,-8.006900,112.766700
+D45,Candi Kidal,Budaya,Jawa Timur,08:00,16:00,60,-8.026600,112.709200
+D46,Wisata Bahari Lamongan,Wahana,Jawa Timur,08:30,16:30,180,-6.866000,112.355300
+D47,Maharani Zoo & Cave,Edukasi,Jawa Timur,08:30,16:30,120,-6.866500,112.358200
+D48,Bukit Jaddih,Alam,Jawa Timur,07:00,16:00,90,-7.065800,112.749700
+D49,Pantai Lombang,Alam,Jawa Timur,07:00,17:00,120,-6.940800,114.062000
+D50,Sego Tempong Mbok Wah,Kuliner,Jawa Timur,09:00,22:00,45,-8.231900,114.364200
+D51,Keraton Yogyakarta,Budaya,DI Yogyakarta,08:00,14:00,90,-7.805284,110.364203
+D52,Jalan Malioboro,Budaya,DI Yogyakarta,08:00,23:00,120,-7.792558,110.365823
+D53,Taman Sari,Budaya,DI Yogyakarta,09:00,15:00,60,-7.810015,110.358529
+D54,Candi Prambanan,Budaya,DI Yogyakarta,06:00,17:00,120,-7.752020,110.491467
+D55,Pantai Parangtritis,Alam,DI Yogyakarta,06:00,18:00,120,-8.025515,110.334002
+D56,HeHa Sky View,Wahana,DI Yogyakarta,10:00,21:00,90,-7.849512,110.479530
+D57,Obelix Hills,Wahana,DI Yogyakarta,10:00,21:00,90,-7.799711,110.505842
+D58,Gembira Loka Zoo,Edukasi,DI Yogyakarta,08:30,16:00,180,-7.806214,110.396515
+D59,Museum Ullen Sentalu,Edukasi,DI Yogyakarta,08:30,16:00,90,-7.598322,110.423120
+D60,Gunung Merapi (Kaliurang),Alam,DI Yogyakarta,06:00,16:00,180,-7.540711,110.445732
+D61,Hutan Pinus Pengger,Alam,DI Yogyakarta,08:00,21:00,60,-7.873210,110.457811
+D62,Goa Jomblang,Alam,DI Yogyakarta,08:00,14:00,240,-8.028615,110.638210
+D63,Pantai Indrayanti,Alam,DI Yogyakarta,06:00,18:00,120,-8.150711,110.612530
+D64,Candi Ratu Boko,Budaya,DI Yogyakarta,06:00,18:00,90,-7.770542,110.489412
+D65,Sindu Kusuma Edupark,Wahana,DI Yogyakarta,09:00,17:00,120,-7.766810,110.353315
+D66,Jogja Bay Waterpark,Wahana,DI Yogyakarta,09:00,16:00,180,-7.747112,110.418413
+D67,Tebing Breksi,Alam,DI Yogyakarta,06:00,21:00,90,-7.781615,110.504511
+D68,Museum Dirgantara,Edukasi,DI Yogyakarta,08:30,15:00,90,-7.794211,110.414321
+D69,Alun-Alun Kidul,Budaya,DI Yogyakarta,15:00,23:00,60,-7.811815,110.363214
+D70,Kopi Klotok,Kuliner,DI Yogyakarta,07:00,21:30,60,-7.671310,110.423925
+
+D71,Kawah Putih,Alam,Jawa Barat,07:00,17:00,120,-7.166200,107.402100
+D72,Tangkuban Perahu,Alam,Jawa Barat,07:00,17:00,120,-6.759600,107.609700
+D73,Trans Studio Bandung,Wahana,Jawa Barat,10:00,18:00,240,-6.925000,107.636500
+D74,Farmhouse Lembang,Wahana,Jawa Barat,09:00,18:00,120,-6.833000,107.605600
+D75,Floating Market Lembang,Wahana,Jawa Barat,09:00,18:00,120,-6.818300,107.618600
+D76,Dusun Bambu,Wahana,Jawa Barat,09:00,17:00,180,-6.794600,107.578600
+D77,Gedung Sate,Budaya,Jawa Barat,08:00,16:00,60,-6.902500,107.618800
+D78,Museum Geologi Bandung,Edukasi,Jawa Barat,09:00,15:00,90,-6.900600,107.621500
+D79,Saung Angklung Udjo,Budaya,Jawa Barat,08:00,17:00,120,-6.898100,107.654800
+D80,Jalan Braga,Budaya,Jawa Barat,00:00,23:59,120,-6.917500,107.609400
+D81,Taman Safari Indonesia Bogor,Wahana,Jawa Barat,08:30,17:00,300,-6.717100,106.946300
+D82,Kebun Raya Bogor,Alam,Jawa Barat,08:00,16:00,180,-6.597600,106.799600
+D83,Curug Cimahi,Alam,Jawa Barat,08:00,17:00,90,-6.799300,107.577500
+D84,Ranca Upas,Alam,Jawa Barat,07:00,17:00,120,-7.138400,107.391600
+D85,Situ Patenggang,Alam,Jawa Barat,08:00,17:00,90,-7.166600,107.356200
+D86,Tebing Keraton,Alam,Jawa Barat,08:00,17:00,90,-6.834000,107.663600
+D87,The Lodge Maribaya,Wahana,Jawa Barat,09:00,17:00,120,-6.828200,107.687400
+D88,Taman Bunga Nusantara,Alam,Jawa Barat,08:00,17:00,180,-6.727500,107.078200
+D89,Little Venice Kota Bunga,Wahana,Jawa Barat,09:00,16:30,120,-6.702700,107.037100
+D90,Kawah Domas,Alam,Jawa Barat,08:00,17:00,90,-6.762100,107.615100
+D91,Kampung Karuhun,Edukasi,Jawa Barat,08:00,16:00,120,-6.931800,107.955500
+D92,Curug Cikaso,Alam,Jawa Barat,07:00,17:00,120,-7.359200,106.617300
+D93,Pantai Ujung Genteng,Alam,Jawa Barat,00:00,23:59,180,-7.362100,106.402200
+D94,Geopark Ciletuh,Alam,Jawa Barat,00:00,23:59,240,-7.195800,106.463300
+D95,Pantai Pelabuhan Ratu,Alam,Jawa Barat,00:00,23:59,120,-6.985900,106.550100
+D96,Puncak Pass Bogor,Alam,Jawa Barat,00:00,23:59,60,-6.703200,106.993600
+D97,JungleLand Adventure Theme Park,Wahana,Jawa Barat,10:00,17:00,240,-6.578700,106.892900
+D98,Curug Nangka,Alam,Jawa Barat,08:00,16:00,90,-6.657500,106.732400
+D99,Istana Bogor,Budaya,Jawa Barat,09:00,15:00,90,-6.593600,106.794000
+D100,Cimory Riverside,Kuliner,Jawa Barat,08:00,21:00,90,-6.633700,106.882100
+D101,Kampung Daun Culture Gallery,Kuliner,Jawa Barat,10:00,22:00,90,-6.817400,107.605300
+D102,Paskal Food Market,Kuliner,Jawa Barat,11:00,23:00,90,-6.915000,107.596000
+D103,Batagor Kingsley,Kuliner,Jawa Barat,08:00,20:00,45,-6.917300,107.616600
+D104,Mie Kocok Mang Dadeng,Kuliner,Jawa Barat,09:00,16:00,45,-6.924200,107.619000
+D105,Surabi Enhaii,Kuliner,Jawa Barat,15:00,23:00,60,-6.859600,107.596000
+D106,Jalan Asia Afrika,Budaya,Jawa Barat,00:00,23:59,60,-6.921300,107.607300
+D107,D Dieuland,Wahana,Jawa Barat,09:00,22:00,120,-6.840200,107.623100
+D108,Gunung Papandayan,Alam,Jawa Barat,07:00,17:00,240,-7.319700,107.731400
+D109,Situ Bagendit,Alam,Jawa Barat,08:00,17:00,90,-7.166200,107.940400
+D110,Cipanas Garut,Alam,Jawa Barat,06:00,21:00,120,-7.185200,107.886400
+D111,Pantai Santolo,Alam,Jawa Barat,00:00,23:59,120,-7.664400,107.683500
+D112,Pantai Pangandaran,Alam,Jawa Barat,00:00,23:59,180,-7.702300,108.653400
+D113,Green Canyon,Alam,Jawa Barat,08:00,16:00,180,-7.728900,108.455600
+D114,Pantai Batu Karas,Alam,Jawa Barat,00:00,23:59,120,-7.747100,108.498800
+D115,Waduk Jatiluhur,Alam,Jawa Barat,08:00,17:00,120,-6.529800,107.387900
+D116,Curug Malela,Alam,Jawa Barat,08:00,16:00,120,-6.980400,107.194700
+D117,Kawah Galunggung,Alam,Jawa Barat,07:00,16:00,120,-7.253600,108.058300
+D118,Kampung Naga,Budaya,Jawa Barat,08:00,16:00,90,-7.362100,107.994200
+D119,Gunung Ciremai,Alam,Jawa Barat,00:00,23:59,300,-6.892200,108.406100
+D120,Keraton Kasepuhan Cirebon,Budaya,Jawa Barat,08:00,17:00,90,-6.726600,108.571400
